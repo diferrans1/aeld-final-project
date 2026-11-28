@@ -1,1 +1,5 @@
 build/
+bme280-reader/*.o
+bme280-reader/bme280-reader
+bme280-reader/test_bme280
+bme280-reader/test_bmp180

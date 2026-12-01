@@ -3,3 +3,10 @@ bme280-reader/*.o
 bme280-reader/bme280-reader
 bme280-reader/test_bme280
 bme280-reader/test_bmp180
+bmp180-driver/*.o
+bmp180-driver/*.ko
+bmp180-driver/*.mod
+bmp180-driver/*.mod.c
+bmp180-driver/.*.cmd
+bmp180-driver/Module.symvers
+bmp180-driver/modules.order

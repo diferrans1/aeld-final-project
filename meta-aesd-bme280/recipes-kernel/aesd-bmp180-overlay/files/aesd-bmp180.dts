@@ -1,0 +1,26 @@
+// SPDX-License-Identifier: GPL-2.0
+/*
+ * BMP180 (GY-68 board) on I2C1 at the fixed address 0x77.
+ * The project specific compatible string keeps the in-tree bmp280 driver
+ * from binding (issue #12). Enabled with "dtoverlay=aesd-bmp180".
+ */
+/dts-v1/;
+/plugin/;
+
+/ {
+	compatible = "brcm,bcm2835";
+
+	fragment@0 {
+		target = <&i2c_arm>;
+		__overlay__ {
+			#address-cells = <1>;
+			#size-cells = <0>;
+			status = "okay";
+
+			bmp180@77 {
+				compatible = "aesd,aesd-bmp180";
+				reg = <0x77>;
+			};
+		};
+	};
+};

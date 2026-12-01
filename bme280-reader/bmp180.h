@@ -1,7 +1,12 @@
 #ifndef BMP180_H
 #define BMP180_H
 
+/* Shared by the bme280-reader app and the aesd-bmp180 kernel driver. */
+#ifdef __KERNEL__
+#include <linux/types.h>
+#else
 #include <stdint.h>
+#endif
 
 /* Register map (BMP180 datasheet, section 5) */
 #define BMP180_ADDR          0x77  /* fixed, cannot be changed */

@@ -82,3 +82,6 @@ found BMP180 (chip ID 0x55) at 0x77
 temperature: 22.80 C  pressure: 992.44 hPa
 ```
 The pressure is the station pressure. Weather reports give pressure adjusted to sea level, which reads higher (about 12 hPa per 100 m of altitude).
+
+## 8. Reliability test
+See [reliability-test.md](reliability-test.md) for the stability and sensor disconnect tests.
